@@ -1,4 +1,4 @@
-#ARM v7 Assembly example creating a Mandelbrot fractal 
+# ARM v7 Assembly example creating a Mandelbrot fractal 
 The web based CPU emulator CPUlator (https://cpulator.01xz.net/) is a great way to dive into the topic how a CPU is working on the lowest level.
 This code generates a black and white Mandelbrot fractal in the 320x240 VGA pixel buffer.
 
